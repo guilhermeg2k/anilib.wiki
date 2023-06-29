@@ -32,7 +32,7 @@ npm run build
 
 ### Generate SQLITE DataBase
 ```sh
-npm run db-generate
+npm run db-migrate
 npm run db-seed
 ```
 
