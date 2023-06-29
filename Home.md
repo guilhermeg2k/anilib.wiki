@@ -1,2 +1,2 @@
-### Welcome to the anilib wiki!
+### Welcome to the Anilib Wiki!
 
