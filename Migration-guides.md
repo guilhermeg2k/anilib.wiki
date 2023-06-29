@@ -9,6 +9,12 @@ git pull
 npm run install
 ```
 
+- Build
+  - Make sure your build folder it's empty or doesn't exists yet
+```sh
+npm run build
+```
+
 - Generate new SQLITE DB
 ```sh
 npm run db-generate
