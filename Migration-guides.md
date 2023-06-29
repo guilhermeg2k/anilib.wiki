@@ -5,7 +5,7 @@ git pull
 ```
 
 - Install new dependecies and build
-  - Make sure your build folder it's empty or doesn't exists yet
+  - Make sure that your build folder it's empty or doesn't exists yet
 ```sh
 npm run install
 npm run build
