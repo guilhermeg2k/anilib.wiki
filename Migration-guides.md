@@ -1,3 +1,4 @@
+If you have problems doing any migration please open an issue [here](https://github.com/guilhermeg2k/anilib/issues)
 # < 0.7 -> 0.8
 - Update your repository
 ```sh
@@ -151,6 +152,6 @@ console.log(movedFiles.join('\n'));
 console.log(`Successfully moved ${movedFiles.length} files.`);
 ```
 
-If you have problems doing that migration please open an issue [here](https://github.com/guilhermeg2k/anilib/issues)
+
 
 
