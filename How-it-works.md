@@ -1,0 +1,9 @@
+- You add directories to your library
+  - Anilib will understand that each folder of this directory it's an anime
+  - It will try to get data from the AniList API based on the folder name
+  - Then it will look for every `mp4` or `mkv` files inside of the directories
+    - Every found file its considered an episode
+    - If it's a `mkv` file it will try to convert to mp4
+    - If the mkv or mp4 files aren't compatible, they will be also reencoded
+    - It will extracts the episode cover, subtitles and previews from the episode file
+- When you finish adding your directories and update your library, you will be able to watch your animes in any device connected to your local network
