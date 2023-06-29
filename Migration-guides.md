@@ -4,14 +4,10 @@
 git pull
 ```
 
-- Install new dependecies
-```sh
-npm run install
-```
-
-- Build
+- Install new dependecies and build
   - Make sure your build folder it's empty or doesn't exists yet
 ```sh
+npm run install
 npm run build
 ```
 
