@@ -24,7 +24,7 @@ NODE_ENV=production
 ```
 
 ### In the project folder install dependencies and build
-
+Make sure that your build folder it's empty or doesn't exists yet
 ```sh
 npm install
 npm run build
