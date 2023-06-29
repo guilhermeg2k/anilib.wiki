@@ -28,6 +28,10 @@ NODE_ENV=production
 ```sh
 npm install
 npm run build
+```
+
+### Generate SQLITE DataBase
+```sh
 npm run db-generate
 npm run db-seed
 ```
