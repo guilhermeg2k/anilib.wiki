@@ -1,4 +1,69 @@
 If you have problems doing any migration please open an issue [here](https://github.com/guilhermeg2k/anilib/issues)
+
+# 0.8 -> 0.9
+On the version 0.9 the major change was the subtitle engine that before was using the native HTML5 wich supports webvtt to a custom engine that supports the .ass format  (˵ ͡° ͜ʖ ͡°˵).
+
+Thus what you need todo is delete all subtitle entries on the database, you can do that on the prisma studio by running
+```sh
+npm run db-studio
+```
+then going to subtitles table and deleting everything.
+
+You may also want to delete vtt files if you still have the mkv files from the episodes and want a more accurate ass subtitle.
+
+If you let the vtt file it will generate the ass file from the vtt, but if you delete it will try to get from the original mkv file (If it has).  
+
+Keep in mind that mp4 can't hold subtitles so if you deleted the original file anilib can't extract the subtitle from the converted mp4 (so don't delete from thoose that you don't have the mkv)
+
+There is a node script to help deleting vtt files from folders: 
+
+```js
+const fs = require('fs');
+const path = require('path');
+
+function deleteVttFiles(directoryPaths) {
+  directoryPaths.forEach((directoryPath) => {
+    fs.readdir(directoryPath, (err, files) => {
+      if (err) {
+        console.error(`Error reading directory "${directoryPath}":`, err);
+        return;
+      }
+
+      files.forEach((file) => {
+        const filePath = path.join(directoryPath, file);
+
+        fs.stat(filePath, (err, stats) => {
+          if (err) {
+            console.error('Error getting file stats:', err);
+            return;
+          }
+
+          if (stats.isDirectory()) {
+            deleteVttFiles([filePath]); // Recursively delete in subdirectory
+          } else if (path.extname(filePath) === '.vtt') {
+            fs.unlink(filePath, (err) => {
+              if (err) {
+                console.error('Error deleting file:', err);
+              } else {
+                console.log('Deleted:', filePath);
+              }
+            });
+          }
+        });
+      });
+    });
+  });
+}
+
+// Usage example:
+const directoryPaths = [
+  '/home/user/Videos/Animes/Oshi no Ko',
+  '/home/user/Videos/Animes/JJK',
+];
+
+deleteVttFiles(directoryPaths);
+```
+
 # < 0.7 -> 0.8
 - Update your repository
 ```sh
