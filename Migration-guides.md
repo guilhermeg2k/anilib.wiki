@@ -1,4 +1,4 @@
-If you have problems doing any migration please open an issue [here](https://github.com/guilhermeg2k/anilib/issues)
+If you have any problem doing a migration, please open an issue [here](https://github.com/guilhermeg2k/anilib/issues)
 
 # 0.8 -> 0.9
 On the version 0.9 the major change was the subtitle engine that before was using the native HTML5 wich supports webvtt to a custom engine that supports the .ass format  (˵ ͡° ͜ʖ ͡°˵).
