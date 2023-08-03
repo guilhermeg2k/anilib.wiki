@@ -13,7 +13,7 @@ You may also want to delete vtt files if you still have the mkv files from the e
 
 If you let the vtt file it will generate the ass file from the vtt, but if you delete it will try to get from the original mkv file (If it has).  
 
-Keep in mind that mp4 can't hold subtitles so if you deleted the original file anilib can't extract the subtitle from the converted mp4 (so don't delete from thoose that you don't have the mkv)
+Keep in mind that mp4 can't hold subtitles so if you deleted the original file anilib can't extract the subtitle from the converted mp4 (so don't delete from thoose that you don't have the mkv anymore)
 
 There is a node script to help deleting vtt files from folders: 
 
